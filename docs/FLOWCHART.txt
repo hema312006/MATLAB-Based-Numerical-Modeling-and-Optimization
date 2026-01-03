@@ -1,0 +1,81 @@
+╔═══════════════════════════════════════════════════════════════════════╗
+║              REUSABLE ROCKET SIMULATION FLOWCHART                     ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+                            ┌─────────┐
+                            │  START  │
+                            └────┬────┘
+                                 │
+                    ┌────────────▼────────────┐
+                    │ Load Rocket Parameters  │
+                    │ - Mass, Drag, Area      │
+                    │ - Initial Conditions    │
+                    └────────────┬────────────┘
+                                 │
+                    ┌────────────▼────────────┐
+                    │ Simulate ODE Dynamics   │
+                    │ - Integrate equations   │
+                    │ - Compute trajectory    │
+                    └────────────┬────────────┘
+                                 │
+                    ┌────────────▼────────────┐
+                    │ Optimize Trajectory     │
+                    │ - Newton's method       │
+                    │ - Minimize fuel cost    │
+                    └────────────┬────────────┘
+                                 │
+                    ┌────────────▼────────────┐
+                    │ Solve Heat Equation     │
+                    │ - Finite difference     │
+                    │ - Engine temperature    │
+                    └────────────┬────────────┘
+                                 │
+                    ┌────────────▼────────────┐
+                    │ Generate Sensor Data    │
+                    │ - Add measurement noise │
+                    └────────────┬────────────┘
+                                 │
+                    ┌────────────▼────────────┐
+                    │ Apply Fourier Filter    │
+                    │ - FFT transform         │
+                    │ - Remove noise          │
+                    └────────────┬────────────┘
+                                 │
+                    ┌────────────▼────────────┐
+                    │ Apply Kalman Filter     │
+                    │ - Predict state         │
+                    │ - Update estimate       │
+                    └────────────┬────────────┘
+                                 │
+                    ┌────────────▼────────────┐
+                    │ Stability Analysis      │
+                    │ - Compute eigenvalues   │
+                    │ - SVD decomposition     │
+                    └────────────┬────────────┘
+                                 │
+                    ┌────────────▼────────────┐
+                    │ PCA Analysis            │
+                    │ - Reduce dimensions     │
+                    │ - Find patterns         │
+                    └────────────┬────────────┘
+                                 │
+                    ┌────────────▼────────────┐
+                    │ Monte Carlo Simulation  │
+                    │ - Run N iterations      │
+                    │ - Random perturbations  │
+                    └────────────┬────────────┘
+                                 │
+                    ┌────────────▼────────────┐
+                    │ Generate All Plots      │
+                    │ - Save to results/      │
+                    └────────────┬────────────┘
+                                 │
+                    ┌────────────▼────────────┐
+                    │ Display Summary Report  │
+                    │ - Success metrics       │
+                    │ - Performance stats     │
+                    └────────────┬────────────┘
+                                 │
+                            ┌────▼────┐
+                            │   END   │
+                            └─────────┘

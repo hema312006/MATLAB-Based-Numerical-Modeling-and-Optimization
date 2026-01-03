@@ -1,0 +1,77 @@
+╔═══════════════════════════════════════════════════════════════════════╗
+║         REUSABLE ROCKET TRAJECTORY OPTIMIZATION SYSTEM                ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+                    ┌─────────────────────────────┐
+                    │   INPUT PARAMETERS          │
+                    │  - Rocket Mass              │
+                    │  - Initial Height/Velocity  │
+                    │  - Drag Coefficient         │
+                    │  - Engine Specifications    │
+                    └──────────────┬──────────────┘
+                                   │
+                    ┌──────────────▼──────────────┐
+                    │   ODE SOLVER (Sem 1)        │
+                    │  - Rocket Dynamics          │
+                    │  - ode45 Integration        │
+                    │  - State: [h, v]            │
+                    └──────────────┬──────────────┘
+                                   │
+                ┌──────────────────┴──────────────────┐
+                │                                     │
+    ┌───────────▼──────────┐           ┌────────────▼─────────┐
+    │ CONVEX OPTIMIZATION  │           │  PDE HEAT SOLVER     │
+    │  (Sem 2)             │           │  (Sem 3)             │
+    │ - Newton's Method    │           │ - Finite Difference  │
+    │ - Gradient/Hessian   │           │ - Engine Temperature │
+    │ - Fuel Minimization  │           │ - Thermal Analysis   │
+    └───────────┬──────────┘           └────────────┬─────────┘
+                │                                    │
+                └──────────────┬─────────────────────┘
+                               │
+                ┌──────────────▼──────────────┐
+                │   SENSOR DATA PROCESSING    │
+                └──────────────┬──────────────┘
+                               │
+                ┌──────────────┴──────────────┐
+                │                             │
+    ┌───────────▼──────────┐     ┌──────────▼──────────┐
+    │ FOURIER FILTERING    │     │  KALMAN FILTER      │
+    │  (Sem 2)             │     │  (Sem 3)            │
+    │ - FFT/IFFT           │     │ - State Estimation  │
+    │ - Noise Removal      │     │ - Sensor Fusion     │
+    └───────────┬──────────┘     └──────────┬──────────┘
+                │                           │
+                └──────────┬────────────────┘
+                           │
+                ┌──────────▼──────────────┐
+                │  STABILITY ANALYSIS     │
+                │  (Sem 2)                │
+                │ - Eigenvalue Analysis   │
+                │ - SVD Decomposition     │
+                │ - Stability Margins     │
+                └──────────┬──────────────┘
+                           │
+                ┌──────────▼──────────────┐
+                │  PCA ANALYSIS (Sem 3)   │
+                │ - Dimensionality Reduce │
+                │ - Pattern Recognition   │
+                │ - Variance Analysis     │
+                └──────────┬──────────────┘
+                           │
+                ┌──────────▼──────────────┐
+                │  MONTE CARLO SIM        │
+                │  (Sem 1)                │
+                │ - Random Perturbations  │
+                │ - Uncertainty Analysis  │
+                │ - Success Rate          │
+                └──────────┬──────────────┘
+                           │
+                ┌──────────▼──────────────┐
+                │   RESULTS & PLOTS       │
+                │ - Trajectory Curves     │
+                │ - Optimization History  │
+                │ - Heat Distribution     │
+                │ - Stability Graphs      │
+                │ - Statistical Analysis  │
+                └─────────────────────────┘
